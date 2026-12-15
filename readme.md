@@ -22,3 +22,4 @@ firmware/
   - `sgpu/vangogh_lite_unified_evt1.bin`: Xclipse 940 (`sgpu`) GPU firmware.
   - `ath12k/WCN7850/hw2.0/*`: Qualcomm WCN7850 Wi-Fi firmware (`amss.bin`, `board-2.bin`, `m3.bin`).
   - `qca/hmtbtfw20.tlv`, `qca/hmtnv20.*`: Qualcomm WCN7850 Bluetooth firmware and NVM blobs.
+  - `u-boot-4m.bin`: Exynos 2400 (`e1s`) U-Boot chainloader binary (to be padded to 4 MiB and prepended to Linux `Image`).
